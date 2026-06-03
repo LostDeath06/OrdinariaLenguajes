@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hojas de estilo CSS</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header>
+        <h1>Demo de Hojas de Estilo CSS</h1>
+        <p class="lema">Selectores, modelo de caja, Flexbox y Grid en un solo ejemplo.</p>
+    </header>
+
+    <nav class="menu">
+        <a href="#selectores">Selectores</a>
+        <a href="#caja">Modelo de caja</a>
+        <a href="#flexbox">Flexbox</a>
+        <a href="#grid">Grid</a>
+        <a href="#responsive">Responsive</a>
+    </nav>
+
+    <main>
+        <section id="selectores">
+            <h2>Selectores</h2>
+            <p>Parrafo normal.</p>
+            <p class="resaltado">Parrafo con clase <code>.resaltado</code>.</p>
+            <p id="unico">Parrafo con id <code>#unico</code>.</p>
+            <p>Texto con <a href="#">enlace</a> dentro.</p>
+        </section>
+
+        <section id="caja">
+            <h2>Modelo de caja</h2>
+            <div class="caja-demo">Caja con margin, border y padding.</div>
+        </section>
+
+        <section id="flexbox">
+            <h2>Flexbox</h2>
+            <div class="flex-contenedor">
+                <div class="flex-item">Item 1</div>
+                <div class="flex-item">Item 2</div>
+                <div class="flex-item">Item 3</div>
+                <div class="flex-item">Item 4</div>
+            </div>
+        </section>
+
+        <section id="grid">
+            <h2>Grid</h2>
+            <div class="grid-contenedor">
+                <div class="grid-item">A</div>
+                <div class="grid-item">B</div>
+                <div class="grid-item">C</div>
+                <div class="grid-item">D</div>
+                <div class="grid-item">E</div>
+                <div class="grid-item">F</div>
+            </div>
+        </section>
+
+        <section id="responsive">
+            <h2>Responsive</h2>
+            <p>Redimensiona la ventana para ver como cambian el menu y las cajas. Esta seccion usa media queries.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Ejercicio de CSS3 - Modulo Lenguajes de Marcas.</p>
+    </footer>
+</body>
+</html>

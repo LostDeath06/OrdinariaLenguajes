@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio personal - ejercicio final de unidad">
+    <title>Portfolio - Christian Velasquez</title>
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="alternate" type="application/rss+xml" title="Blog RSS" href="blog.xml">
+</head>
+<body>
+    <header class="cabecera">
+        <div class="contenedor cabecera-inner">
+            <h1>Christian Velasquez</h1>
+            <nav>
+                <a href="#sobre-mi">Sobre mi</a>
+                <a href="#proyectos">Proyectos</a>
+                <a href="#contacto">Contacto</a>
+                <a href="blog.xml">RSS</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="contenedor">
+        <section id="sobre-mi" class="hero">
+            <h2>Desarrollador web en formacion</h2>
+            <p>Aprendiendo HTML5, CSS3 y JavaScript en el modulo de Lenguajes de Marcas del ciclo DAW/DAM.</p>
+        </section>
+
+        <section id="proyectos">
+            <h2>Proyectos</h2>
+            <div class="galeria">
+                <article class="proyecto">
+                    <h3>Cafeteria Aroma</h3>
+                    <p>Sitio web ficticio con carta, horario y formulario de reserva.</p>
+                    <span class="tag">HTML</span><span class="tag">CSS</span>
+                </article>
+                <article class="proyecto">
+                    <h3>Feed RSS personal</h3>
+                    <p>Canal de sindicacion con las ultimas publicaciones del blog.</p>
+                    <span class="tag">XML</span><span class="tag">RSS</span>
+                </article>
+                <article class="proyecto">
+                    <h3>Demo de CSS Grid</h3>
+                    <p>Ejemplo de maquetacion responsive con Grid y Flexbox.</p>
+                    <span class="tag">CSS3</span><span class="tag">Grid</span>
+                </article>
+            </div>
+        </section>
+
+        <section id="contacto">
+            <h2>Contacto</h2>
+            <form>
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" name="nombre" required>
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+                <label for="mensaje">Mensaje</label>
+                <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="pie">
+        <p>&copy; 2026 Christian Velasquez - Portfolio del modulo de Lenguajes de Marcas.</p>
+    </footer>
+</body>
+</html>

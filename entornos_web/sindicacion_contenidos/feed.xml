@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+    <channel>
+        <title>Blog de Lenguajes de Marcas</title>
+        <link>https://ejemplo.com/blog</link>
+        <description>Apuntes y novedades del modulo de Lenguajes de Marcas.</description>
+        <language>es-es</language>
+        <lastBuildDate>Mon, 03 Jun 2026 10:00:00 +0200</lastBuildDate>
+
+        <item>
+            <title>Estructura de un documento HTML5</title>
+            <link>https://ejemplo.com/blog/html5-estructura</link>
+            <description>Repaso de las partes obligatorias de un documento HTML5.</description>
+            <pubDate>Mon, 03 Jun 2026 09:00:00 +0200</pubDate>
+            <guid>https://ejemplo.com/blog/html5-estructura</guid>
+        </item>
+
+        <item>
+            <title>Selectores avanzados de CSS3</title>
+            <link>https://ejemplo.com/blog/css3-selectores</link>
+            <description>Pseudoclases, pseudoelementos y selectores de atributo.</description>
+            <pubDate>Sun, 02 Jun 2026 18:30:00 +0200</pubDate>
+            <guid>https://ejemplo.com/blog/css3-selectores</guid>
+        </item>
+
+        <item>
+            <title>Validar HTML con el W3C</title>
+            <link>https://ejemplo.com/blog/validacion-w3c</link>
+            <description>Como utilizar el Markup Validation Service paso a paso.</description>
+            <pubDate>Sat, 01 Jun 2026 12:15:00 +0200</pubDate>
+            <guid>https://ejemplo.com/blog/validacion-w3c</guid>
+        </item>
+    </channel>
+</rss>

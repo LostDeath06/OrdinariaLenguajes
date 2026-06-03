@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Publicacion web en GitHub Pages</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header class="hero">
+        <h1>Publicacion en GitHub Pages</h1>
+        <p>Pagina estatica preparada para servirse desde el subdominio <code>usuario.github.io</code>.</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Pasos resumidos</h2>
+            <ol>
+                <li>Crear un repositorio publico en GitHub.</li>
+                <li>Inicializar git en el proyecto local: <code>git init</code></li>
+                <li>Anadir y confirmar los archivos: <code>git add .</code> y <code>git commit -m "primer commit"</code></li>
+                <li>Asociar el remoto: <code>git remote add origin https://github.com/usuario/repo.git</code></li>
+                <li>Subir la rama principal: <code>git push -u origin main</code></li>
+                <li>En GitHub: <em>Settings -&gt; Pages -&gt; Branch: main</em> y guardar.</li>
+                <li>Esperar 1-2 minutos y visitar <code>https://usuario.github.io/repo/</code>.</li>
+            </ol>
+        </section>
+
+        <section>
+            <h2>Archivos de este ejercicio</h2>
+            <ul>
+                <li><code>index.html</code> - pagina principal.</li>
+                <li><code>estilos.css</code> - hoja de estilos.</li>
+                <li><code>README.md</code> - guia de despliegue paso a paso.</li>
+            </ul>
+            <p>Subiendo solo estos tres archivos a la raiz de un repositorio se obtiene un sitio funcional.</p>
+        </section>
+
+        <section>
+            <h2>Verificacion</h2>
+            <p>Cuando la pagina este publicada, la URL deberia abrir esta misma vista. Si aparece el README.md en lugar del HTML significa que falta el archivo <code>index.html</code> o que GitHub Pages aun no ha terminado de desplegar.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Ejercicio de despliegue con GitHub Pages.</p>
+    </footer>
+</body>
+</html>

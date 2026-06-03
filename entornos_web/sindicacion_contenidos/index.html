@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Sindicacion de contenidos - RSS y Atom</title>
+    <link rel="alternate" type="application/rss+xml" title="RSS Feed" href="feed.xml">
+    <link rel="alternate" type="application/atom+xml" title="Atom Feed" href="atom.xml">
+    <style>
+        body { font-family: Verdana, sans-serif; max-width: 700px; margin: 2rem auto; padding: 1rem; background: #f4f1ea; }
+        h1 { color: #c0392b; }
+        .feed-link { display: inline-block; background: #c0392b; color: white; padding: 0.5rem 1rem; text-decoration: none; border-radius: 4px; margin-right: 0.5rem; }
+        .feed-link:hover { background: #962d22; }
+        code { background: #eee; padding: 0.2rem 0.4rem; }
+    </style>
+</head>
+<body>
+    <h1>Sindicacion de contenidos</h1>
+    <p>Esta pagina ofrece dos canales de sindicacion para suscribirse a las novedades:</p>
+    <p>
+        <a class="feed-link" href="feed.xml">Suscribirse via RSS</a>
+        <a class="feed-link" href="atom.xml">Suscribirse via Atom</a>
+    </p>
+    <h2>Archivos del ejercicio</h2>
+    <ul>
+        <li><code>feed.xml</code> - canal RSS 2.0 con 3 entradas.</li>
+        <li><code>atom.xml</code> - canal Atom 1.0 con las mismas entradas.</li>
+    </ul>
+    <h2>Validacion</h2>
+    <p>Ambos archivos pueden validarse en <a href="https://validator.w3.org/feed/">W3C Feed Validation Service</a>.</p>
+</body>
+</html>

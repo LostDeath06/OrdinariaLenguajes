@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalogo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:noNamespaceSchemaLocation="productos.xsd">
+    <producto codigo="A001">
+        <nombre>Teclado mecanico</nombre>
+        <precio>59.95</precio>
+        <stock>12</stock>
+    </producto>
+    <producto codigo="A002">
+        <nombre>Raton inalambrico</nombre>
+        <precio>24.50</precio>
+        <stock>40</stock>
+    </producto>
+    <producto codigo="A003">
+        <nombre>Monitor 24 pulgadas</nombre>
+        <precio>149.00</precio>
+        <stock>5</stock>
+    </producto>
+</catalogo>

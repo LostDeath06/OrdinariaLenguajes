@@ -1,0 +1,142 @@
+:root {
+    --color-principal: #3498db;
+    --color-oscuro: #2c3e50;
+    --color-acento: #e74c3c;
+    --color-claro: #ecf0f1;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--color-claro);
+    color: var(--color-oscuro);
+    line-height: 1.5;
+}
+
+header {
+    background: var(--color-oscuro);
+    color: white;
+    padding: 2rem;
+    text-align: center;
+}
+
+.lema {
+    font-style: italic;
+    margin-top: 0.5rem;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    background: var(--color-principal);
+    padding: 1rem;
+    flex-wrap: wrap;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    text-decoration: underline;
+}
+
+main {
+    max-width: 1000px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+section {
+    background: white;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+h2 {
+    color: var(--color-principal);
+    border-bottom: 2px solid var(--color-principal);
+    padding-bottom: 0.3rem;
+    margin-bottom: 1rem;
+}
+
+.resaltado {
+    background: yellow;
+    padding: 0.3rem;
+}
+
+#unico {
+    color: var(--color-acento);
+    font-weight: bold;
+}
+
+a {
+    color: var(--color-principal);
+}
+
+.caja-demo {
+    background: var(--color-principal);
+    color: white;
+    padding: 20px;
+    margin: 20px;
+    border: 5px solid var(--color-oscuro);
+    text-align: center;
+}
+
+.flex-contenedor {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.flex-item {
+    flex: 1 1 150px;
+    background: var(--color-principal);
+    color: white;
+    padding: 1.5rem;
+    text-align: center;
+    border-radius: 4px;
+}
+
+.grid-contenedor {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+}
+
+.grid-item {
+    background: var(--color-acento);
+    color: white;
+    padding: 1.5rem;
+    text-align: center;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    background: var(--color-oscuro);
+    color: white;
+    padding: 1rem;
+    margin-top: 2rem;
+}
+
+@media (max-width: 600px) {
+    .grid-contenedor {
+        grid-template-columns: 1fr;
+    }
+    .menu {
+        flex-direction: column;
+        align-items: center;
+    }
+}

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ejercicio sobre la estructura basica de un documento HTML5">
+    <meta name="author" content="Christian Velasquez">
+    <title>Estructura de un documento HTML</title>
+</head>
+<body>
+    <header>
+        <h1>Estructura de un documento HTML</h1>
+        <p>Mi primera pagina con estructura semantica completa.</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#introduccion">Introduccion</a></li>
+            <li><a href="#contenido">Contenido</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="introduccion">
+            <h2>Introduccion</h2>
+            <p>Este documento demuestra las partes obligatorias de un HTML5: doctype, html con lang, head con meta y title, y body con etiquetas semanticas.</p>
+        </section>
+
+        <section id="contenido">
+            <h2>Contenido principal</h2>
+            <article>
+                <h3>Articulo de ejemplo</h3>
+                <p>El elemento <code>&lt;article&gt;</code> representa contenido independiente y reutilizable.</p>
+            </article>
+            <aside>
+                <h3>Nota lateral</h3>
+                <p>Informacion complementaria al contenido principal.</p>
+            </aside>
+        </section>
+
+        <section id="contacto">
+            <h2>Contacto</h2>
+            <address>
+                Email: <a href="mailto:ejemplo@correo.com">ejemplo@correo.com</a>
+            </address>
+        </section>
+    </main>
+
+    <footer>
+        <p>2026 - Ejercicio del modulo de Lenguajes de Marcas.</p>
+    </footer>
+</body>
+</html>

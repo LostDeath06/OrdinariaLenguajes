@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="view_cafeteria_fidelidad_tree" model="ir.ui.view">
+        <field name="name">cafeteria.fidelidad.tree</field>
+        <field name="model">cafeteria.fidelidad</field>
+        <field name="arch" type="xml">
+            <tree string="Tarjetas de fidelidad">
+                <field name="codigo"/>
+                <field name="cliente_id"/>
+                <field name="puntos"/>
+                <field name="nivel"/>
+                <field name="activa"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="view_cafeteria_fidelidad_form" model="ir.ui.view">
+        <field name="name">cafeteria.fidelidad.form</field>
+        <field name="model">cafeteria.fidelidad</field>
+        <field name="arch" type="xml">
+            <form string="Tarjeta de fidelidad">
+                <sheet>
+                    <group>
+                        <field name="codigo"/>
+                        <field name="cliente_id"/>
+                        <field name="puntos"/>
+                        <field name="nivel"/>
+                        <field name="fecha_alta"/>
+                        <field name="activa"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_cafeteria_fidelidad" model="ir.actions.act_window">
+        <field name="name">Tarjetas de fidelidad</field>
+        <field name="res_model">cafeteria.fidelidad</field>
+        <field name="view_mode">tree,form</field>
+    </record>
+
+    <record id="seq_cafeteria_fidelidad" model="ir.sequence">
+        <field name="name">Codigo tarjeta fidelidad</field>
+        <field name="code">cafeteria.fidelidad</field>
+        <field name="prefix">FID-</field>
+        <field name="padding">5</field>
+    </record>
+
+    <menuitem id="menu_cafeteria_root" name="Fidelidad"/>
+    <menuitem id="menu_cafeteria_fidelidad" name="Tarjetas" parent="menu_cafeteria_root" action="action_cafeteria_fidelidad"/>
+
+</odoo>

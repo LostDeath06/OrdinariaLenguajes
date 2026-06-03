@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="peliculas.xsl"?>
+<peliculas>
+    <pelicula anyo="1972" genero="drama">
+        <titulo>El Padrino</titulo>
+        <director>Francis Ford Coppola</director>
+        <duracion unidad="min">175</duracion>
+        <nota>9.2</nota>
+    </pelicula>
+    <pelicula anyo="1994" genero="drama">
+        <titulo>Pulp Fiction</titulo>
+        <director>Quentin Tarantino</director>
+        <duracion unidad="min">154</duracion>
+        <nota>8.9</nota>
+    </pelicula>
+    <pelicula anyo="2010" genero="ciencia-ficcion">
+        <titulo>Origen</titulo>
+        <director>Christopher Nolan</director>
+        <duracion unidad="min">148</duracion>
+        <nota>8.8</nota>
+    </pelicula>
+    <pelicula anyo="2019" genero="thriller">
+        <titulo>Parasitos</titulo>
+        <director>Bong Joon-ho</director>
+        <duracion unidad="min">132</duracion>
+        <nota>8.5</nota>
+    </pelicula>
+    <pelicula anyo="2001" genero="animacion">
+        <titulo>El viaje de Chihiro</titulo>
+        <director>Hayao Miyazaki</director>
+        <duracion unidad="min">125</duracion>
+        <nota>8.6</nota>
+    </pelicula>
+</peliculas>

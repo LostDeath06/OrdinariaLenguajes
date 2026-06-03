@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalogo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:noNamespaceSchemaLocation="productos.xsd">
+    <producto codigo="B001">
+        <nombre>Producto sin stock declarado</nombre>
+        <precio>10.00</precio>
+        <!-- falta el elemento stock obligatorio -->
+    </producto>
+    <producto>
+        <!-- error: falta atributo codigo obligatorio -->
+        <nombre>Producto sin codigo</nombre>
+        <precio>-5.00</precio>
+        <!-- error: precio negativo no esta permitido -->
+        <stock>3</stock>
+    </producto>
+    <producto codigo="B003">
+        <nombre>Stock no numerico</nombre>
+        <precio>20.00</precio>
+        <stock>diez</stock>
+        <!-- error: stock debe ser numero no negativo -->
+    </producto>
+</catalogo>

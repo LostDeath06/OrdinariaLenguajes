@@ -1,0 +1,64 @@
+body {
+    font-family: Georgia, serif;
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 1.5rem;
+    background-color: #fafafa;
+    color: #222;
+    line-height: 1.6;
+}
+
+header {
+    border-bottom: 3px solid #16a085;
+    padding-bottom: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+h1 {
+    color: #16a085;
+    margin: 0;
+}
+
+h2 {
+    color: #2c3e50;
+    margin-top: 1.5rem;
+}
+
+section {
+    background-color: white;
+    padding: 1rem 1.5rem;
+    margin-bottom: 1.5rem;
+    border-left: 4px solid #16a085;
+    border-radius: 4px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 0.5rem;
+    text-align: left;
+}
+
+th {
+    background-color: #16a085;
+    color: white;
+}
+
+code {
+    background-color: #eee;
+    padding: 0.1rem 0.3rem;
+    border-radius: 3px;
+    font-family: Consolas, monospace;
+}
+
+footer {
+    text-align: center;
+    color: #888;
+    font-size: 0.9rem;
+    margin-top: 2rem;
+}

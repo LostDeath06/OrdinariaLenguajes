@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Examen final - ficha de pelicula">
+    <title>Ficha de pelicula - Examen Final</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header class="cabecera">
+        <h1>CineFichas</h1>
+        <p>Ficha completa de pelicula como ejercicio de examen final.</p>
+    </header>
+
+    <main class="ficha">
+        <article>
+            <header>
+                <h2>El Padrino</h2>
+                <p><em>The Godfather (1972)</em></p>
+            </header>
+
+            <figure>
+                <img src="https://via.placeholder.com/300x420?text=Poster" alt="Poster de la pelicula El Padrino" width="300" height="420">
+                <figcaption>Poster oficial.</figcaption>
+            </figure>
+
+            <section>
+                <h3>Ficha tecnica</h3>
+                <dl>
+                    <dt>Director</dt><dd>Francis Ford Coppola</dd>
+                    <dt>Genero</dt><dd>Drama, mafia</dd>
+                    <dt>Duracion</dt><dd>175 minutos</dd>
+                    <dt>Pais</dt><dd>Estados Unidos</dd>
+                    <dt>Idioma original</dt><dd>Ingles</dd>
+                </dl>
+            </section>
+
+            <section>
+                <h3>Reparto principal</h3>
+                <ul>
+                    <li>Marlon Brando como Don Vito Corleone</li>
+                    <li>Al Pacino como Michael Corleone</li>
+                    <li>James Caan como Sonny Corleone</li>
+                    <li>Robert Duvall como Tom Hagen</li>
+                </ul>
+            </section>
+
+            <section>
+                <h3>Sinopsis</h3>
+                <p>La historia de la familia Corleone, una de las cinco familias de la mafia de Nueva York. Don Vito Corleone, el patriarca, se opone a entrar en el negocio del trafico de drogas y su decision desencadena una guerra entre familias que marcara para siempre a su hijo menor, Michael.</p>
+            </section>
+
+            <section>
+                <h3>Valoraciones</h3>
+                <table>
+                    <thead>
+                        <tr><th>Fuente</th><th>Nota</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>IMDb</td><td>9,2 / 10</td></tr>
+                        <tr><td>FilmAffinity</td><td>9,0 / 10</td></tr>
+                        <tr><td>Rotten Tomatoes</td><td>97 %</td></tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <section>
+                <h3>Valora la pelicula</h3>
+                <form>
+                    <label for="usuario">Tu nombre</label>
+                    <input type="text" id="usuario" name="usuario" required>
+
+                    <label for="nota">Nota (0-10)</label>
+                    <input type="number" id="nota" name="nota" min="0" max="10" step="0.1" required>
+
+                    <label for="comentario">Comentario</label>
+                    <textarea id="comentario" name="comentario" rows="3"></textarea>
+
+                    <button type="submit">Enviar valoracion</button>
+                </form>
+            </section>
+        </article>
+    </main>
+
+    <footer class="pie">
+        <p>&copy; 2026 CineFichas - Examen final del modulo de Lenguajes de Marcas.</p>
+    </footer>
+</body>
+</html>

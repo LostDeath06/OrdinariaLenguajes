@@ -1,0 +1,9 @@
+<!ELEMENT biblioteca (libro+)>
+<!ELEMENT libro (titulo, autor+, anyo, genero?)>
+<!ATTLIST libro
+    id ID #REQUIRED
+    disponible (si|no) "si">
+<!ELEMENT titulo (#PCDATA)>
+<!ELEMENT autor (#PCDATA)>
+<!ELEMENT anyo (#PCDATA)>
+<!ELEMENT genero (#PCDATA)>

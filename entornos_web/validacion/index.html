@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Validacion HTML y CSS</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header>
+        <h1>Validacion de documentos HTML y CSS</h1>
+        <p>Esta pagina esta disenada para pasar la validacion oficial del W3C.</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Validadores oficiales</h2>
+            <ul>
+                <li><a href="https://validator.w3.org/" target="_blank" rel="noopener">W3C Markup Validation Service (HTML)</a></li>
+                <li><a href="https://jigsaw.w3.org/css-validator/" target="_blank" rel="noopener">W3C CSS Validation Service</a></li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Pasos para validar este archivo</h2>
+            <ol>
+                <li>Abrir el validador del W3C en el navegador.</li>
+                <li>Elegir la pestana <em>Validate by File Upload</em> y seleccionar <code>index.html</code>.</li>
+                <li>Comprobar que el resultado es <strong>Document checking completed. No errors or warnings to show.</strong></li>
+                <li>Repetir el proceso con <code>estilos.css</code> en el validador CSS.</li>
+            </ol>
+        </section>
+
+        <section>
+            <h2>Errores frecuentes que evita esta pagina</h2>
+            <table>
+                <thead>
+                    <tr><th>Error</th><th>Como se evita aqui</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>Falta <code>&lt;!DOCTYPE html&gt;</code></td><td>Declarado en la primera linea</td></tr>
+                    <tr><td>Atributo <code>lang</code> ausente</td><td>Se usa <code>lang="es"</code></td></tr>
+                    <tr><td>Etiquetas no cerradas</td><td>Todas las etiquetas se cierran correctamente</td></tr>
+                    <tr><td>Atributo <code>alt</code> en imagenes</td><td>Toda imagen incluiria alt descriptivo</td></tr>
+                    <tr><td>Codificacion no declarada</td><td>Se usa <code>&lt;meta charset="UTF-8"&gt;</code></td></tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <p>Ejercicio de validacion - Modulo Lenguajes de Marcas.</p>
+    </footer>
+</body>
+</html>

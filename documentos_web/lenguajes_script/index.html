@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>JavaScript - sintaxis basica</title>
+    <style>
+        body { font-family: Consolas, monospace; max-width: 700px; margin: 2rem auto; padding: 1rem; background: #1e1e2e; color: #f8f8f2; }
+        h1 { color: #f1fa8c; }
+        h2 { color: #50fa7b; margin-top: 1.5rem; }
+        button { background: #bd93f9; color: #1e1e2e; border: none; padding: 0.5rem 1rem; cursor: pointer; font-weight: bold; border-radius: 4px; margin-right: 0.4rem; }
+        button:hover { background: #ff79c6; }
+        #salida { background: #282a36; padding: 1rem; border-radius: 4px; min-height: 100px; white-space: pre-wrap; }
+    </style>
+</head>
+<body>
+    <h1>Sintaxis basica de JavaScript</h1>
+    <p>Pulsa cada boton para ejecutar la demo correspondiente. La salida aparece abajo.</p>
+
+    <h2>Demos disponibles</h2>
+    <button onclick="demoVariables()">Variables y tipos</button>
+    <button onclick="demoOperadores()">Operadores</button>
+    <button onclick="demoCondicionales()">Condicionales</button>
+    <button onclick="demoBucles()">Bucles</button>
+    <button onclick="demoFunciones()">Funciones</button>
+    <button onclick="demoArrays()">Arrays</button>
+    <button onclick="limpiar()">Limpiar</button>
+
+    <h2>Salida</h2>
+    <pre id="salida">(esperando ejecucion...)</pre>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pong - Proyecto de Videojuego</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <div class="contenedor">
+        <header>
+            <h1>PONG</h1>
+            <p>Mueve el raton para controlar la pala izquierda. Primero a 5 puntos gana.</p>
+        </header>
+
+        <div class="hud">
+            <div>Jugador: <span id="puntos-jugador">0</span></div>
+            <div>Record: <span id="record">0</span></div>
+            <div>CPU: <span id="puntos-cpu">0</span></div>
+        </div>
+
+        <canvas id="lienzo" width="640" height="400"></canvas>
+
+        <div class="controles">
+            <button id="btn-iniciar">Iniciar</button>
+            <button id="btn-pausa">Pausa</button>
+            <button id="btn-reset">Reiniciar</button>
+            <label>
+                <input type="checkbox" id="sonido" checked> Sonido
+            </label>
+        </div>
+
+        <div id="mensaje" class="mensaje oculto"></div>
+    </div>
+
+    <script src="juego.js"></script>
+</body>
+</html>

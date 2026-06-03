@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Eliminacion de elementos del DOM</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 800px; margin: 2rem auto; padding: 1rem; background: #fdf6e3; }
+        h1 { color: #c0392b; }
+        h2 { color: #c0392b; }
+        #toolbar { margin: 1rem 0; }
+        #toolbar button { background: #c0392b; color: white; border: none; padding: 0.5rem 1rem; margin-right: 0.3rem; cursor: pointer; border-radius: 4px; }
+        #toolbar button:hover { background: #962d22; }
+        #galeria {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            gap: 1rem;
+        }
+        .card {
+            background: white;
+            padding: 1rem;
+            border-radius: 6px;
+            box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+            text-align: center;
+            position: relative;
+        }
+        .card .borrar {
+            position: absolute;
+            top: 4px;
+            right: 6px;
+            background: #c0392b;
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 22px;
+            height: 22px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        .card.expirada { opacity: 0.4; }
+        #log { background: #002b36; color: #93a1a1; padding: 0.7rem; border-radius: 4px; margin-top: 1rem; font-family: Consolas, monospace; min-height: 60px; }
+    </style>
+</head>
+<body>
+    <h1>Eliminacion de elementos del DOM</h1>
+    <p>Cada tarjeta tiene su boton de borrado individual. Tambien hay acciones masivas en la barra superior.</p>
+
+    <div id="toolbar">
+        <button onclick="borrarPrimero()">Borrar primero (removeChild)</button>
+        <button onclick="borrarUltimo()">Borrar ultimo (.remove)</button>
+        <button onclick="borrarExpiradas()">Borrar expiradas</button>
+        <button onclick="vaciarGaleria()">Vaciar galeria</button>
+        <button onclick="restablecer()">Restablecer</button>
+    </div>
+
+    <h2>Galeria de tarjetas</h2>
+    <div id="galeria"></div>
+
+    <h2>Log</h2>
+    <pre id="log">(esperando acciones...)</pre>
+
+    <script src="script.js"></script>
+</body>
+</html>

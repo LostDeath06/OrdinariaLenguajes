@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<agenda xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="contactos.xsd">
+    <contacto>
+        <nombre>Ana Martin</nombre>
+        <email>ana.martin@ejemplo.com</email>
+        <telefono>+34666112233</telefono>
+    </contacto>
+    <contacto>
+        <nombre>Luis Perez</nombre>
+        <email>luis@correo.es</email>
+    </contacto>
+</agenda>

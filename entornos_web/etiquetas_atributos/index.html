@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Etiquetas y atributos de HTML</title>
+</head>
+<body>
+    <h1>Catalogo de etiquetas y atributos HTML</h1>
+
+    <h2>1. Encabezados (h1 a h6)</h2>
+    <h1>Titulo de nivel 1</h1>
+    <h2>Titulo de nivel 2</h2>
+    <h3>Titulo de nivel 3</h3>
+    <h4>Titulo de nivel 4</h4>
+    <h5>Titulo de nivel 5</h5>
+    <h6>Titulo de nivel 6</h6>
+
+    <h2>2. Texto y formato</h2>
+    <p>Este es un parrafo con texto <strong>en negrita semantica</strong>, <em>en cursiva semantica</em>, <mark>resaltado</mark>, <del>borrado</del> e <ins>insertado</ins>.</p>
+    <p>Tambien <small>texto pequeno</small>, <sub>subindice</sub> y <sup>superindice</sup>.</p>
+    <blockquote cite="https://www.w3.org">Cita en bloque procedente del W3C.</blockquote>
+    <pre><code>codigo preformateado
+con saltos de linea</code></pre>
+
+    <h2>3. Listas</h2>
+    <ul>
+        <li>Lista desordenada item 1</li>
+        <li>Lista desordenada item 2</li>
+    </ul>
+    <ol start="3">
+        <li>Lista ordenada empezando en 3</li>
+        <li>Siguiente item</li>
+    </ol>
+    <dl>
+        <dt>HTML</dt>
+        <dd>Lenguaje de marcado de hipertexto.</dd>
+        <dt>CSS</dt>
+        <dd>Hojas de estilo en cascada.</dd>
+    </dl>
+
+    <h2>4. Enlaces e imagenes</h2>
+    <a href="https://developer.mozilla.org" target="_blank" rel="noopener" title="Documentacion de MDN">Enlace externo a MDN</a>
+    <br>
+    <img src="https://via.placeholder.com/200x100" alt="Imagen de ejemplo" width="200" height="100">
+
+    <h2>5. Tabla con atributos</h2>
+    <table border="1">
+        <caption>Productos en stock</caption>
+        <thead>
+            <tr><th scope="col">Producto</th><th scope="col">Precio</th><th scope="col">Stock</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>Teclado</td><td>25 EUR</td><td>10</td></tr>
+            <tr><td>Raton</td><td>15 EUR</td><td>20</td></tr>
+        </tbody>
+    </table>
+
+    <h2>6. Formulario con atributos</h2>
+    <form action="#" method="post">
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre" maxlength="50">
+        <br>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+        <br>
+        <label for="edad">Edad:</label>
+        <input type="number" id="edad" name="edad" min="0" max="120">
+        <br>
+        <button type="submit">Enviar</button>
+    </form>
+
+    <h2>7. Atributos globales (id, class, data-*, title)</h2>
+    <p id="parrafo-especial" class="destacado" title="Tooltip al pasar el raton" data-categoria="ejemplo">
+        Este parrafo lleva id, class, data-categoria y title.
+    </p>
+</body>
+</html>

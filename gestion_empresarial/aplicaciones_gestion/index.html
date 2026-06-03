@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aplicaciones de gestion empresarial</title>
+    <style>
+        :root { --primario: #714b67; --fondo: #f4f1f3; --texto: #2d2d2d; }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: 'Segoe UI', sans-serif; background: var(--fondo); color: var(--texto); line-height: 1.5; }
+        header { background: var(--primario); color: white; text-align: center; padding: 2rem 1rem; }
+        main { max-width: 1000px; margin: 2rem auto; padding: 0 1rem; }
+        section { background: white; padding: 1.5rem; margin-bottom: 1.5rem; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        h2 { color: var(--primario); margin-bottom: 0.6rem; border-bottom: 2px solid var(--primario); padding-bottom: 0.3rem; }
+        table { width: 100%; border-collapse: collapse; margin-top: 0.5rem; }
+        th, td { padding: 0.6rem; border: 1px solid #ddd; text-align: left; }
+        th { background: var(--primario); color: white; }
+        tr:nth-child(even) { background: #fafafa; }
+        .badge { display: inline-block; padding: 0.2rem 0.5rem; border-radius: 12px; font-size: 0.85rem; font-weight: bold; color: white; }
+        .libre { background: #27ae60; }
+        .propietario { background: #e67e22; }
+        .nube { background: #2980b9; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Aplicaciones de gestion empresarial</h1>
+        <p>Tipos, caracteristicas y comparativa de los principales ERPs.</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Tipos de aplicacion</h2>
+            <ul>
+                <li><strong>ERP</strong> (Enterprise Resource Planning): integra todos los procesos de la empresa.</li>
+                <li><strong>CRM</strong> (Customer Relationship Management): centrado en clientes y ventas.</li>
+                <li><strong>SCM</strong> (Supply Chain Management): cadena de suministro.</li>
+                <li><strong>BI</strong> (Business Intelligence): analitica y cuadros de mando.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Caracteristicas comunes</h2>
+            <ul>
+                <li>Arquitectura modular (ventas, compras, almacen, contabilidad, RRHH).</li>
+                <li>Base de datos centralizada y unica fuente de verdad.</li>
+                <li>Roles y permisos por usuario.</li>
+                <li>Capacidad de integracion via API (REST, XML-RPC, SOAP).</li>
+                <li>Despliegue on-premise o en la nube (SaaS).</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Comparativa de ERPs</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Producto</th>
+                        <th>Modelo</th>
+                        <th>Mercado</th>
+                        <th>Lenguaje</th>
+                        <th>Base de datos</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Odoo</td>
+                        <td><span class="badge libre">Libre/Community</span> + <span class="badge propietario">Enterprise</span></td>
+                        <td>PYMES y grandes empresas</td>
+                        <td>Python</td>
+                        <td>PostgreSQL</td>
+                    </tr>
+                    <tr>
+                        <td>Dolibarr</td>
+                        <td><span class="badge libre">Libre</span></td>
+                        <td>Autonomos y PYMES</td>
+                        <td>PHP</td>
+                        <td>MySQL / MariaDB</td>
+                    </tr>
+                    <tr>
+                        <td>ERPNext</td>
+                        <td><span class="badge libre">Libre</span></td>
+                        <td>PYMES</td>
+                        <td>Python (framework Frappe)</td>
+                        <td>MariaDB</td>
+                    </tr>
+                    <tr>
+                        <td>SAP S/4HANA</td>
+                        <td><span class="badge propietario">Propietario</span></td>
+                        <td>Grandes corporaciones</td>
+                        <td>ABAP</td>
+                        <td>SAP HANA</td>
+                    </tr>
+                    <tr>
+                        <td>Microsoft Dynamics 365</td>
+                        <td><span class="badge propietario">Propietario</span> <span class="badge nube">Nube</span></td>
+                        <td>Medianas y grandes</td>
+                        <td>C# / X++</td>
+                        <td>SQL Server / Azure SQL</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section>
+            <h2>Decision: que ERP usar en este modulo</h2>
+            <p>Para los siguientes ejercicios se elige <strong>Odoo Community</strong> por ser libre, modular, ampliamente documentado y desplegable facilmente con Docker. Esto se concreta en el ejercicio de <code>instalacion</code>.</p>
+        </section>
+    </main>
+</body>
+</html>

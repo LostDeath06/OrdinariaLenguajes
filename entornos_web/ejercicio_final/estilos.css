@@ -1,0 +1,116 @@
+:root {
+    --primario: #1abc9c;
+    --oscuro: #2c3e50;
+    --claro: #ecf0f1;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    color: var(--oscuro);
+    background: var(--claro);
+    line-height: 1.6;
+}
+
+.contenedor { max-width: 1100px; margin: 0 auto; padding: 0 1rem; }
+
+.cabecera {
+    background: var(--oscuro);
+    color: white;
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.cabecera-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.cabecera nav a {
+    color: white;
+    margin-left: 1rem;
+    text-decoration: none;
+}
+
+.cabecera nav a:hover { color: var(--primario); }
+
+.hero {
+    text-align: center;
+    padding: 4rem 1rem;
+    background: linear-gradient(135deg, var(--primario), var(--oscuro));
+    color: white;
+    border-radius: 8px;
+    margin: 2rem 0;
+}
+
+.hero h2 { font-size: 2rem; margin-bottom: 0.5rem; }
+
+section { margin-bottom: 3rem; }
+
+section h2 {
+    color: var(--primario);
+    border-bottom: 3px solid var(--primario);
+    padding-bottom: 0.3rem;
+    margin-bottom: 1.5rem;
+}
+
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+}
+
+.proyecto {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    transition: transform 0.2s;
+}
+
+.proyecto:hover { transform: translateY(-4px); }
+
+.proyecto h3 { color: var(--oscuro); margin-bottom: 0.4rem; }
+
+.tag {
+    display: inline-block;
+    background: var(--primario);
+    color: white;
+    padding: 0.2rem 0.6rem;
+    border-radius: 12px;
+    font-size: 0.8rem;
+    margin: 0.4rem 0.3rem 0 0;
+}
+
+form { display: flex; flex-direction: column; gap: 0.6rem; max-width: 500px; background: white; padding: 1.5rem; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+label { font-weight: bold; }
+input, textarea { padding: 0.6rem; border: 1px solid #bbb; border-radius: 4px; font-family: inherit; }
+button {
+    padding: 0.7rem;
+    background: var(--primario);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+button:hover { background: #16a085; }
+
+.pie {
+    background: var(--oscuro);
+    color: var(--claro);
+    text-align: center;
+    padding: 1rem;
+    margin-top: 3rem;
+}
+
+@media (max-width: 600px) {
+    .cabecera-inner { flex-direction: column; }
+    .cabecera nav { margin-top: 0.5rem; }
+    .cabecera nav a { margin: 0 0.5rem; }
+}

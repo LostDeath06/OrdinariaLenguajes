@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+    <channel>
+        <title>Blog de Christian</title>
+        <link>https://ejemplo.com/portfolio</link>
+        <description>Notas y proyectos del modulo de Lenguajes de Marcas.</description>
+        <language>es-es</language>
+        <item>
+            <title>Mi primer portfolio en HTML5</title>
+            <link>https://ejemplo.com/portfolio</link>
+            <description>Reflexion sobre el ejercicio final de la unidad.</description>
+            <pubDate>Mon, 03 Jun 2026 09:00:00 +0200</pubDate>
+        </item>
+    </channel>
+</rss>

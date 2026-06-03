@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Manipulacion de estilos con JavaScript</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body data-tema="claro">
+    <header>
+        <h1>Manipulacion de estilos</h1>
+        <p>Cambia los estilos del documento desde JavaScript.</p>
+    </header>
+
+    <main>
+        <section class="panel">
+            <h2>1. element.style (estilo inline)</h2>
+            <p id="texto-inline">Cambiame de color y tamano.</p>
+            <button onclick="cambiarStyle()">Aplicar estilo inline</button>
+            <button onclick="resetearStyle()">Resetear</button>
+        </section>
+
+        <section class="panel">
+            <h2>2. classList (clases dinamicas)</h2>
+            <div id="caja-clase" class="caja">Caja con clases</div>
+            <button onclick="toggleClase('activa')">toggle .activa</button>
+            <button onclick="toggleClase('grande')">toggle .grande</button>
+            <button onclick="toggleClase('redondeada')">toggle .redondeada</button>
+        </section>
+
+        <section class="panel">
+            <h2>3. Variables CSS (tema oscuro)</h2>
+            <p>El boton de abajo cambia el atributo <code>data-tema</code> del <code>&lt;body&gt;</code> y CSS responde con variables.</p>
+            <button onclick="cambiarTema()">Alternar tema claro/oscuro</button>
+        </section>
+
+        <section class="panel">
+            <h2>4. setProperty sobre :root</h2>
+            <p>El control modifica directamente la variable CSS <code>--color-principal</code>.</p>
+            <label for="picker">Color principal:</label>
+            <input type="color" id="picker" value="#3498db" onchange="cambiarColor(this.value)">
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

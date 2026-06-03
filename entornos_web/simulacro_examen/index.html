@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulacro de examen - Cafeteria Aroma</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header class="hero">
+        <h1>Cafeteria Aroma</h1>
+        <p>El mejor cafe de especialidad de la ciudad.</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#carta">Carta</a></li>
+            <li><a href="#horario">Horario</a></li>
+            <li><a href="#reserva">Reservar</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="carta">
+            <h2>Nuestra carta</h2>
+            <article class="producto">
+                <h3>Espresso</h3>
+                <p>Cafe puro, intenso y aromatico.</p>
+                <p class="precio">1,50 EUR</p>
+            </article>
+            <article class="producto">
+                <h3>Capuccino</h3>
+                <p>Espresso con leche vaporizada y espuma.</p>
+                <p class="precio">2,20 EUR</p>
+            </article>
+            <article class="producto">
+                <h3>Latte</h3>
+                <p>Espresso suave con abundante leche cremosa.</p>
+                <p class="precio">2,50 EUR</p>
+            </article>
+        </section>
+
+        <section id="horario">
+            <h2>Horario</h2>
+            <table>
+                <thead>
+                    <tr><th>Dia</th><th>Apertura</th><th>Cierre</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>Lunes-Viernes</td><td>07:00</td><td>20:00</td></tr>
+                    <tr><td>Sabado</td><td>09:00</td><td>22:00</td></tr>
+                    <tr><td>Domingo</td><td>10:00</td><td>14:00</td></tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="reserva">
+            <h2>Reserva tu mesa</h2>
+            <form>
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" required>
+
+                <label for="fecha">Fecha:</label>
+                <input type="date" id="fecha" name="fecha" required>
+
+                <label for="personas">Numero de personas:</label>
+                <input type="number" id="personas" name="personas" min="1" max="10" required>
+
+                <button type="submit">Reservar</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Cafeteria Aroma - Calle Falsa 123, Madrid.</p>
+    </footer>
+</body>
+</html>

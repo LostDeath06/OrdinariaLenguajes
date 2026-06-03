@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <title>Blog de Lenguajes de Marcas</title>
+    <subtitle>Apuntes y novedades del modulo.</subtitle>
+    <link href="https://ejemplo.com/blog/atom.xml" rel="self"/>
+    <link href="https://ejemplo.com/blog"/>
+    <updated>2026-06-03T10:00:00+02:00</updated>
+    <id>urn:uuid:60a76c80-d399-11d9-b91C-0003939e0af6</id>
+    <author>
+        <name>Christian Velasquez</name>
+        <email>christian.velasquez.a@gmail.com</email>
+    </author>
+
+    <entry>
+        <title>Estructura de un documento HTML5</title>
+        <link href="https://ejemplo.com/blog/html5-estructura"/>
+        <id>urn:uuid:1225c695-cfb8-4ebb-aaaa-80da344efa6a</id>
+        <updated>2026-06-03T09:00:00+02:00</updated>
+        <summary>Repaso de las partes obligatorias de un documento HTML5.</summary>
+    </entry>
+
+    <entry>
+        <title>Selectores avanzados de CSS3</title>
+        <link href="https://ejemplo.com/blog/css3-selectores"/>
+        <id>urn:uuid:1225c695-cfb8-4ebb-aaaa-80da344efa6b</id>
+        <updated>2026-06-02T18:30:00+02:00</updated>
+        <summary>Pseudoclases, pseudoelementos y selectores de atributo.</summary>
+    </entry>
+
+    <entry>
+        <title>Validar HTML con el W3C</title>
+        <link href="https://ejemplo.com/blog/validacion-w3c"/>
+        <id>urn:uuid:1225c695-cfb8-4ebb-aaaa-80da344efa6c</id>
+        <updated>2026-06-01T12:15:00+02:00</updated>
+        <summary>Como utilizar el Markup Validation Service paso a paso.</summary>
+    </entry>
+</feed>
